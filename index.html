@@ -14,6 +14,13 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <!-- Custom OBMC Stylesheet -->
     <link rel="stylesheet" href="style.css">
+    <style>
+        /* Keep mobile collapse menu visible when toggled via .show or .obmc-open */
+        #obmcNavbar.collapse.show,
+        #obmcNavbar.obmc-open {
+            display: block !important;
+        }
+    </style>
 </head>
 <body>
 
@@ -47,7 +54,7 @@
                                 <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
                                 <li class="nav-item"><a class="nav-link" href="#admissions">Admissions</a></li>
                                 <li class="nav-item"><a class="nav-link" href="#academics">Academics</a></li>
-                                <li class="nav-item"><a class="nav-link" href="#student-life">Student Life</a></li>
+                                <li class="nav-item"><a class="nav-link" href="studentlife.html">Student Life</a></li>
                                 <li class="nav-item"><a class="nav-link" href="#campuses">Campuses</a></li>
                             </ul>
                             <ul class="navbar-nav justify-content-xl-end flex-wrap gap-xl-3">
@@ -130,6 +137,40 @@
         </section>
 
 
+        <section id="about" class="py-5 bg-white">
+            <div class="container py-4">
+                <div class="text-center mb-5">
+                    <h2 class="section-heading mb-3">About Us</h2>
+                    <p class="campus-intro-text mx-auto mb-2">
+                        Founded in 1966, Operation Brotherhood Montessori Center pioneers authentic Montessori education in the Philippines, nurturing independent thinkers and compassionate leaders.
+                    </p>
+                </div>
+
+                <div class="row g-4 justify-content-center text-center">
+                    <div class="col-md-5">
+                        <article class="program-card h-100">
+                            <div class="program-img-wrap mb-3 shadow-sm">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRp69CsA2gHGpmwf8DsQS2ezhoF7eIZndmDjmx0hTwJdHXHrZeoJD2INJLg&s=10" alt="Operation Brotherhood Montessori Center celebrates 60 Years since 1966" class="img-fluid">
+                            </div>
+                            <h3 class="program-title mb-1">60 Years of Excellence</h3>
+                            <p class="program-age fst-italic">A diamond legacy of authentic Montessori education since 1966</p>
+                        </article>
+                    </div>
+
+                    <div class="col-md-5">
+                        <article class="program-card h-100">
+                            <div class="program-img-wrap mb-3 shadow-sm">
+                                <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/92735a00-c408-472d-8bd6-73c26ca8a95a/CASA+PROGRAM+2+-+20240226_121149.jpg?format=2500w" alt="Casa student working with wooden Montessori learning materials" class="img-fluid">
+                            </div>
+                            <h3 class="program-title mb-1">The Montessori Method</h3>
+                            <p class="program-age fst-italic">Self-directed, hands-on learning in prepared environments</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
         <section id="academics" class="py-5 bg-white">
             <div class="container py-4">
                 <h2 class="section-heading text-center mb-5">Academic Programs</h2>
@@ -182,12 +223,60 @@
                     <div class="col">
                         <article class="program-card h-100">
                             <div class="program-img-wrap mb-3 shadow-sm">
-                                <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/dd77fda9-d2bd-47aa-9576-830b020639f2/JAR_4005a+%281%29.jpg" class="img-fluid">
+                                <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/dd77fda9-d2bd-47aa-9576-830b020639f2/JAR_4005a+%281%29.jpg" alt="Senior High School students in class" class="img-fluid">
                             </div>
                             <h3 class="program-title mb-1">Senior High School</h3>
                             <p class="program-age fst-italic">(Ages 17 to 18)</p>
                         </article>
                     </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="student-life" class="py-5 bg-light border-top">
+            <div class="container py-4">
+                <div class="text-center mb-5">
+                    <h2 class="section-heading mb-3">Student Life</h2>
+                    <p class="campus-intro-text mx-auto mb-2">
+                        Beyond the classroom, students grow in confidence, teamwork, and creativity through clubs, athletics, and campus events.
+                    </p>
+                </div>
+
+                <div class="row g-4 text-center">
+                    <div class="col-md-4">
+                        <article class="program-card h-100">
+                            <div class="program-img-wrap mb-3 shadow-sm">
+                                <img src="https://cisjax.org/wp-content/uploads/2023/07/extracurricular-activities.jpg" alt="Students playing indoor volleyball during school athletics" class="img-fluid">
+                            </div>
+                            <h3 class="program-title mb-1">Athletics &amp; Sports</h3>
+                            <p class="program-age fst-italic">Team spirit, discipline, and active wellness</p>
+                        </article>
+                    </div>
+
+                    <div class="col-md-4">
+                        <article class="program-card h-100">
+                            <div class="program-img-wrap mb-3 shadow-sm">
+                                <img src="https://www.lvc.edu/student-life/wp-content/uploads/sites/3/2022/11/Student-Engagement-Fair_0204.jpg.webp" alt="Students collaborating at a group table with project materials" class="img-fluid">
+                            </div>
+                            <h3 class="program-title mb-1">Clubs &amp; Organizations</h3>
+                            <p class="program-age fst-italic">Student leadership, discovery, and collaboration</p>
+                        </article>
+                    </div>
+
+                    <div class="col-md-4">
+                        <article class="program-card h-100">
+                            <div class="program-img-wrap mb-3 shadow-sm">
+                                <img src="https://www.liberty.edu/news/wp-content/uploads/sites/137/back-to-school-bash.jpg" alt="Students gathering outdoors at a campus life event" class="img-fluid">
+                            </div>
+                            <h3 class="program-title mb-1">Campus Events &amp; Community</h3>
+                            <p class="program-age fst-italic">School traditions, celebrations, and camaraderie</p>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="text-center mt-4">
+                    <a href="#admissions" class="btn btn-obmc-pill px-4 py-2">Join Our Community</a>
                 </div>
             </div>
         </section>
@@ -221,7 +310,7 @@
                         </div>
                     </div>
 
- 
+
                     <div class="carousel-item">
                         <div class="campus-slide-bg" style="background-image: url(https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/affba656-d015-4b96-a8ba-3ef5bbbc2c39/OBMC+MONTESSORI+GH+-+AY+2026+FA.jpg);">
                             <div class="container h-100 d-flex align-items-end justify-content-center">
@@ -354,6 +443,129 @@
                 </div>
             </div>
         </section>
+
+
+        <section id="foundation" class="py-5 bg-white border-top">
+            <div class="container py-4">
+                <div class="text-center mb-5">
+                    <h2 class="section-heading mb-3">OBMC Foundation</h2>
+                    <p class="campus-intro-text mx-auto mb-2">
+                        Rooted in the spirit of Operation Brotherhood, our foundation extends quality Montessori education, environmental stewardship, and community outreach across the Philippines.
+                    </p>
+                </div>
+
+                <div class="row g-4 justify-content-center text-center">
+                    <div class="col-md-6">
+                        <article class="program-card h-100">
+                            <div class="program-img-wrap mb-3 shadow-sm">
+                                <img src="https://scontent.fmnl25-4.fna.fbcdn.net/v/t39.30808-6/797229490_1522566476571135_2489497355099170412_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=s1200x1500&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=oxbDyuVkcXUQ7kNvwE__r7d&_nc_oc=AdpgVo-enUM39G2aG7AC674zj5vdsQa-We9L7VYBVTE5wFB1222CDvyCy-nD_8SJ-yQ&_nc_zt=23&_nc_ht=scontent.fmnl25-4.fna&_nc_gid=JlcX715L7bvb987OowR3Ag&_nc_ss=7a389&oh=00_AQUD87ngEyzOtgtinftdBmboJVpnTuaJ-1lKvDJPcrOKhA&oe=6B1EF9FA" alt="Operation Brotherhood Community Foundation Environmental Awareness Activities 2025–2026" class="img-fluid">
+                            </div>
+                            <h3 class="program-title mb-1">Community Outreach</h3>
+                            <p class="program-age fst-italic">Environmental awareness, river cleanups, and sustainable initiatives</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="news" class="py-5 bg-light border-top">
+            <div class="container py-4">
+                <div class="text-center mb-5">
+                    <h2 class="section-heading mb-3">Community and News</h2>
+                    <p class="campus-intro-text mx-auto mb-2">
+                        Stay updated with the latest milestones, student achievements, and community celebrations across all five OBMC campuses.
+                    </p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="card border-0 shadow-sm rounded-4 h-100 p-4">
+                            <span class="badge rounded-pill bg-success-subtle text-success align-self-start px-3 py-2 mb-3">Milestone</span>
+                            <h3 class="program-title mb-2">60th Diamond Anniversary</h3>
+                            <p class="text-muted small mb-0">
+                                OBMC celebrates six decades of pioneering Montessori education in the Philippines since 1966 across our five campuses.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card border-0 shadow-sm rounded-4 h-100 p-4">
+                            <span class="badge rounded-pill bg-success-subtle text-success align-self-start px-3 py-2 mb-3">Admissions</span>
+                            <h3 class="program-title mb-2">A.Y. 2027–2028 Enrollment</h3>
+                            <p class="text-muted small mb-0">
+                                Applications are now open from Junior &amp; Advanced Casa through Senior High School in Greenhills, Fairview, Angeles, Las Piñas, and Sta. Ana.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card border-0 shadow-sm rounded-4 h-100 p-4">
+                            <span class="badge rounded-pill bg-success-subtle text-success align-self-start px-3 py-2 mb-3">Community</span>
+                            <h3 class="program-title mb-2">Environmental Stewardship</h3>
+                            <p class="text-muted small mb-0">
+                                Operation Brotherhood Community Foundation reaches 350 seedlings planted, 1,800 kilos of ecobricks, and 3,200 sacks of river trash collected.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="careers" class="py-5 bg-white border-top">
+            <div class="container py-3">
+                <div class="text-center mb-5">
+                    <h2 class="section-heading mb-2">Careers at OBMC</h2>
+                    <p class="text-muted">Join our community of Montessori educators and dedicated staff</p>
+                </div>
+
+                <div class="card border-0 shadow-sm rounded-4 overflow-hidden mb-4">
+                    <div class="table-responsive">
+                        <table class="table table-hover align-middle mb-0 obmc-table">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Position Title</th>
+                                    <th scope="col">Department</th>
+                                    <th scope="col">Campus Location</th>
+                                    <th scope="col" class="text-center">Application Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="fw-bold text-teal">Montessori Casa Directress</td>
+                                    <td>Early Childhood Education</td>
+                                    <td>Greenhills &amp; Fairview</td>
+                                    <td class="text-center"><span class="badge rounded-pill bg-success-subtle text-success px-3 py-2">Accepting Applications</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold text-teal">Grade School &amp; JHS Subject Teachers</td>
+                                    <td>Basic Education</td>
+                                    <td>All 5 Campuses</td>
+                                    <td class="text-center"><span class="badge rounded-pill bg-success-subtle text-success px-3 py-2">Accepting Applications</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold text-teal">Senior High School Faculty (STEM / ABM / HUMSS)</td>
+                                    <td>Senior High School</td>
+                                    <td>Greenhills, Angeles, Las Piñas</td>
+                                    <td class="text-center"><span class="badge rounded-pill bg-success-subtle text-success px-3 py-2">Accepting Applications</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold text-teal">Guidance Counselor &amp; Academic Support Staff</td>
+                                    <td>Student Services</td>
+                                    <td>Sta. Ana &amp; Fairview</td>
+                                    <td class="text-center"><span class="badge rounded-pill bg-warning-subtle text-dark px-3 py-2">Priority Hiring</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="text-center mt-4">
+                    <a href="mailto:info@obmontessori.edu.ph" class="btn btn-obmc-pill px-4 py-2">Send Your Resume</a>
+                </div>
+            </div>
+        </section>
     </main>
 
 
@@ -442,5 +654,25 @@
 
     <!-- Bootstrap 5.3 JS Bundle CDN -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        (function () {
+            const toggler = document.querySelector(".navbar-toggler");
+            const collapseEl = document.getElementById("obmcNavbar");
+            if (!toggler || !collapseEl) return;
+
+            toggler.addEventListener("click", function () {
+                setTimeout(function () {
+                    const hasBootstrapClass = collapseEl.classList.contains("show");
+                    if (!hasBootstrapClass) {
+                        collapseEl.classList.toggle("obmc-open");
+                    } else {
+                        collapseEl.classList.remove("obmc-open");
+                    }
+                    const isOpen = collapseEl.classList.contains("show") || collapseEl.classList.contains("obmc-open");
+                    toggler.setAttribute("aria-expanded", String(isOpen));
+                }, 0);
+            });
+        })();
+    </script>
 </body>
 </html>
